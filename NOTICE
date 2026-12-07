@@ -1,0 +1,13 @@
+NOTICE
+
+This entry's solver is min2phase.js by Shuang Chen (cs0x7f),
+https://github.com/cs0x7f/min2phase.js, used under the MIT license
+(see LICENSE; Copyright (c) 2023 Chen Shuang). The vendored copy
+(min2phase.js) is the upstream file with only two unused helper functions
+removed (they drew on a non-deterministic source the competition forbids
+in entry code); the solver itself is unchanged.
+
+The driver (main.ts) is original code written for this entry (MIT).
+
+min2phase implements Herbert Kociemba's two-phase algorithm for the 3x3x3
+Rubik's Cube, with three-axis + inverse search and premove tails.
